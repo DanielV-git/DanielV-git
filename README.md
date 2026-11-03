@@ -2,12 +2,14 @@
 
 Here are my Repos.
 
-Backports of some official ZDoom releases to run on old gaming machines with Windows XP like mine.
+Backports of some official ZDoom releases like GZDoom and UZDoom to run on old gaming machines with Windows XP like mine.
+
+https://danielv-git.github.io/UZDoomXP/
 
 Tested with Mods like Brutal Doom and Project Brutality. 
 
-GZDoom-WinXP
-UZDoom-WinXP
+GZDoomXP
+UZDoomXP
 
 <!--
 **DanielV-git/DanielV-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
